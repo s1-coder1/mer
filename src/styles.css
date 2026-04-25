@@ -44,6 +44,7 @@ button, input, textarea {
   align-items: center;
   gap: 14px;
   color: white;
+  display: none;
 }
 .brand img {
   width: 62px;
@@ -428,6 +429,7 @@ nav a.active, nav a:hover { color: white; border-color: #5fb6ff; }
   .brand img {
     width: 56px;
     height: 56px;
+    
   }
   .menu-toggle {
     display: inline-flex;
@@ -480,5 +482,8 @@ nav a.active, nav a:hover { color: white; border-color: #5fb6ff; }
     margin-left: 0;
     justify-content: flex-start;
     flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;  
   }
 }

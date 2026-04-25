@@ -42,7 +42,7 @@ function Header() {
     <header className={`site-header ${menuOpen ? "menu-open" : ""}`} >
       <div className="container nav-wrap img">
         <div className="brand">
-          
+          <img src="/assets/image-removebg-preview.png" alt="Merrymed Farm" />
         </div>
 
         <button
